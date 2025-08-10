@@ -1,0 +1,7 @@
+* **addReferral** → O(1)
+* **getDirectReferrals** → O(k)
+* **getAllReferrals** → O(V + E)
+* **getReferralCount** → O(V + E)
+* **findReferralPath** → O(V + E)
+* **getTopReferrers** → O(V log V)
+* **getRandomUser** → O(1)
